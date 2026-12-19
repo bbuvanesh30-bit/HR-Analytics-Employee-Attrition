@@ -1,4 +1,5 @@
-<img width="1280" height="960" alt="HR Analytics Dashboard" src="https://github.com/user-attachments/assets/3bfb4b99-243a-4ab6-bf02-86b2337cdb76" />
+<img width="1152" height="648" alt="HR Analytics Dashboard" src="https://github.com/user-attachments/assets/42bd312a-22d7-4772-a78e-8fc21dee60b4" />![Uploading HR Analytics Dashboard.png…](HR Analytics Dashboard
+)
 HR Analytics – Employee Attrition Analysis
  Project Overview
 This project analyzes 10,000 employee records using Microsoft Excel and Power BI to understand employee attrition, workforce demographics, job roles, income patterns and job satisfaction.
