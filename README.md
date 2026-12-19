@@ -1,4 +1,4 @@
-
+<img width="1600" height="1200" alt="HR Analytics Dashboard" src="https://github.com/user-attachments/assets/5717c48f-8c7f-4db1-8943-02cf86a815b1" />![Uploading HR Analytics Dashboard.png…](HR Analytics Dashboard
 )
 HR Analytics – Employee Attrition Analysis
  Project Overview
